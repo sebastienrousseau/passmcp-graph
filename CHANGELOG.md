@@ -8,6 +8,31 @@ All notable changes to passmcp-graph are documented here. The format follows
 [Semantic Versioning](https://semver.org/) shaped; before 1.0 every
 release moves the patch digit.
 
+## [Unreleased]
+
+Work for the family's 0.0.11 release. The commands, the query language,
+the policy file, the dashboard, the graph format and the exit statuses
+are unchanged from 0.0.10. passmcp-reporting stays required at v0.0.10
+and passmcp's trace runs at v0.0.10 until both tag 0.0.11; the release
+commit moves them, with this heading.
+
+### Added
+
+- **ClusterFuzzLite fuzzes every pull request.** `FuzzParse` (the query
+  parser) and `FuzzConfigNeverStoresASecret` (ingest) are built with
+  libFuzzer and AddressSanitizer (`.clusterfuzzlite/`) and fuzzed for
+  five minutes per pull request (`cflite_pr.yml`); before, `go test`
+  only replayed their seeds. The actions are pinned by commit and the
+  OSS-Fuzz builder image by digest, and `DEVELOPMENT.md` records them.
+
+### Changed
+
+- **GitHub Actions updated**: `actions/setup-go` 7.1.0,
+  `github/codeql-action` 4.39.5, `DavidAnson/markdownlint-cli2-action`
+  25.1.0, `ossf/scorecard-action` 2.6.0 and `sigstore/cosign-installer`
+  4.1.4, pinned by commit
+  ([#22](https://github.com/sebastienrousseau/passmcp-graph/pull/22)).
+
 ## [0.0.10] - 2026-11-13
 
 The family's tenth release. The commands, the query language, the policy

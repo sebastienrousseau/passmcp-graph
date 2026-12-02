@@ -27,6 +27,12 @@ The Go floor is raised only when a release needs a language feature or a
 security fix in the standard library, on a patch release like everything
 else pre-1.0, and the changelog says so.
 
+ClusterFuzzLite's `build_fuzzers` and `run_fuzzers` actions (pinned to
+the commit `v1` names) and the OSS-Fuzz `base-builder-go` image (pinned by
+digest) build and run the fuzz targets in `.clusterfuzzlite/`. They run in
+CI only and are never linked; the maintainer approved them on 2026-12-02 as
+the portfolio's fuzzing standard.
+
 ## Reproducing every CI gate
 
 | CI job | Local command |
@@ -38,6 +44,7 @@ else pre-1.0, and the changelog says so.
 | Vulnerability Scan | `go run golang.org/x/vuln/cmd/govulncheck@latest ./...` |
 | Repository Checks | `make trace-check build versions install-smoke`, `go test ./internal/fixture -run TestThePublishedFixtureIsCurrent`, `goreleaser check` |
 | Licence Headers | `make spdx-check name-guard` |
+| ClusterFuzzLite (pull requests: libFuzzer and AddressSanitizer) | not reproducible without the OSS-Fuzz image; `go test ./...` replays the seeds, and `go test -fuzz=FuzzParse ./internal/query` (or `-fuzz=FuzzConfigNeverStoresASecret ./internal/ingest`) fuzzes one target natively |
 | Markdown & Spelling | `make readme-check`, `markdownlint-cli2 '**/*.md'` and `codespell` |
 | Link Check | `lychee --offline --include-fragments '**/*.md'` |
 | Manual | `pip install --require-hashes -r docs/requirements.txt && mkdocs build --strict` |
