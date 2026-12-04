@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com> */
+/* SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> */
 /* SPDX-License-Identifier: GPL-3.0-only */
 /* The page's one script. It loads in the head, inline or as dashboard.js,
    and sets the saved theme at once, before the first paint; the rest waits
