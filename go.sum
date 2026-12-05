@@ -1,4 +1,4 @@
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
 go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
-satellion.com/passmcp-reporting v0.0.10 h1:9tcXbtLEoT8ruSIlIPK9GwMv/SwcCI7R+bn4GtFhfUA=
-satellion.com/passmcp-reporting v0.0.10/go.mod h1:xDGMMrhmeJGInmWxNUBFIUIMdmfTWK2e/gSPA3gQSjw=
+satellion.com/passmcp-reporting v0.0.11 h1:uhd5Q6srgxJ+3RF4pAfgy6avzl/LrY6IUU/SXCR68/k=
+satellion.com/passmcp-reporting v0.0.11/go.mod h1:1YJ5knxlhlvrW1X8Z4K/+GcfgAQ+zzuHj/V+ud9gQro=

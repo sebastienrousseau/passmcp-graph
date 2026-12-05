@@ -8,13 +8,11 @@ All notable changes to passmcp-graph are documented here. The format follows
 [Semantic Versioning](https://semver.org/) shaped; before 1.0 every
 release moves the patch digit.
 
-## [Unreleased]
+## [0.0.11] - 2026-12-03
 
-Work for the family's 0.0.11 release. The commands, the query language,
-the policy file, the dashboard, the graph format and the exit statuses
-are unchanged from 0.0.10. passmcp-reporting stays required at v0.0.10
-and passmcp's trace runs at v0.0.10 until both tag 0.0.11; the release
-commit moves them, with this heading.
+The family's eleventh release. The commands, the query language, the
+policy file, the dashboard, the graph format and the exit statuses are
+unchanged from 0.0.10.
 
 ### Added
 
@@ -27,6 +25,10 @@ commit moves them, with this heading.
 
 ### Changed
 
+- **In lockstep with passmcp 0.0.11**: passmcp-reporting is required at
+  v0.0.11, and passmcp's trace runs at v0.0.11. passmcp-reporting's
+  `graph` and `attestation` packages are unchanged from v0.0.10, so stored
+  graphs and ingested attestations are unaffected.
 - **GitHub Actions updated**: `actions/setup-go` 7.1.0,
   `github/codeql-action` 4.39.5, `DavidAnson/markdownlint-cli2-action`
   25.1.0, `ossf/scorecard-action` 2.6.0 and `sigstore/cosign-installer`
